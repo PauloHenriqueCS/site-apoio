@@ -54,6 +54,16 @@ Mola nova em porta desalinhada deixa a abertura pesada e não resolve. Mola mais
 3. Visita técnica gratuita para confirmar e orçar — e, na maioria dos casos, resolver na hora.
 4. Aproveitamos para revisar as outras portas do prédio.
 
+## Precisa de conserto com urgência? Confirme a disponibilidade
+
+Entre em contato com a Apoio pelo WhatsApp (11) 99196-1322 para consultar a disponibilidade de visita. Além do vídeo e das fotos indicados nesta página, informe a cidade, a torre ou escada, quantas portas estão afetadas e se o defeito impede a abertura ou o fechamento.
+
+A disponibilidade para comparecer ao condomínio e o prazo para concluir o reparo precisam ser confirmados no atendimento. A avaliação do defeito é necessária para definir se o serviço envolve regulagem, troca de componente ou outra intervenção.
+
+### Vocês conseguem atender uma porta corta-fogo com defeito ainda hoje?
+
+Consulte a disponibilidade pelo WhatsApp (11) 99196-1322, informando a cidade e o problema encontrado. O atendimento no mesmo dia não deve ser considerado confirmado antes do retorno da equipe. O prazo de conclusão do conserto também depende da avaliação e dos componentes necessários.
+
 ## Perguntas frequentes
 
 ### Posso deixar a porta aberta enquanto não conserta?
