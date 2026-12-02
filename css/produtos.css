@@ -23,6 +23,8 @@
 .prod-hero h1{color:#fff;font-size:clamp(2rem,4vw,3.4rem);margin-bottom:1rem}
 .prod-hero h1 .accent{color:var(--brand)}
 .prod-hero .lead{color:rgba(255,255,255,.82);margin-bottom:1.75rem}
+.prod-hero .lead a{color:#fff;text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:2px;text-underline-offset:3px}
+.prod-hero .lead a:hover{text-decoration-color:#fff}
 
 @media (max-width:820px){
   .prod-hero__art{width:100%}

@@ -30,7 +30,7 @@ trust_strip: true
 bloqueio_antes_de_publicar: "nenhum"
 ---
 
-Uma porta corta-fogo só cumpre a função se fechar sozinha, encaixar no batente e abrir sem esforço na hora da fuga. A manutenção da Apoio começa por um diagnóstico do conjunto inteiro — folha, batente, molas, dobradiças, fechadura, trinco e barra antipânico — e indica apenas o que precisa de regulagem, reparo, restauração ou troca. Atendemos condomínios, empresas, indústrias e comércios em São Paulo e região há mais de 15 anos.
+Uma porta corta-fogo só cumpre a função se fechar sozinha, encaixar no batente e abrir sem esforço na hora da fuga. A manutenção da Apoio começa por um diagnóstico do conjunto inteiro — folha, batente, molas, dobradiças, fechadura, trinco e barra antipânico — e indica apenas o que precisa de regulagem, reparo, restauração ou troca. Atendemos condomínios, empresas, indústrias e comércios em São Paulo e região há mais de 15 anos. Para galpões e centros logísticos, veja a [manutenção de portas corta-fogo na Zona Norte de São Paulo](/manutencao-porta-corta-fogo-zona-norte-sp/).
 
 ## O que verificamos em cada porta
 
