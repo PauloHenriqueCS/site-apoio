@@ -45,9 +45,21 @@ A porta corta-fogo é montada em três dobradiças — a norma exige três — e
 - Rangido e folga no eixo.
 - Dobradiça enferrujada em porta de área externa ou garagem.
 
-## Regulagem e troca
+## Como decidir entre regulagem e troca
 
-A regulagem é feita tensionando a mola com o pino no furo correto — sob tensão, o que exige cuidado. Na troca, conferimos se o parafuso ainda fixa na chapa; quando o furo está espanado, aplicamos reforço interno na folha sem alterar a construção da porta.
+### Condição da dobradiça
+
+A avaliação separa problema de ajuste da mola de problema na própria peça. A regulagem é feita tensionando a mola com o pino no furo correto, um trabalho técnico que exige cuidado por causa da tensão. Rangido e folga no eixo, ferrugem (comum em área externa e garagem) ou porta que fica entreaberta mesmo com a mola aérea em bom estado indicam que a dobradiça precisa ser avaliada para troca.
+
+Dá para trocar só uma das três dobradiças, desde que as outras estejam boas e o modelo seja compatível. Em portas antigas, costuma-se trocar as três de uma vez.
+
+### Pontos de fixação
+
+Na troca, a Apoio confere se o parafuso ainda fixa na chapa. Se o furo estiver espanado, aplica um reforço interno na folha, sem alterar a construção da porta. Trocar a peça e corrigir a fixação são etapas diferentes.
+
+### Movimento e fechamento da folha
+
+Folha caída, raspando no piso ou batendo no batente, é um dos sinais de dobradiça com problema. Observe também em que momento a porta deixa de fechar: durante o percurso ou ao chegar ao batente. Contar isso ajuda a equipe a entender o problema. A visita técnica para avaliação é gratuita: [fale com a Apoio pelo WhatsApp](https://wa.me/5511991961322).
 
 ## Como pedir
 

@@ -29,7 +29,9 @@ trust_strip: true
 bloqueio_antes_de_publicar: "nenhum"
 ---
 
-Porta corta-fogo que não fecha sozinha é o defeito nº 1 em vistoria do Corpo de Bombeiros e o mais comum em condomínio. E, na maioria das vezes, não é a porta: é mola, dobradiça, fechadura ou alinhamento. A Apoio diagnostica a causa e conserta no local, em São Paulo e região, com visita técnica gratuita.
+## O que é verificado quando a porta não fecha
+
+A porta fica entreaberta, arrasta no piso ou encosta sem travar? A Apoio Corta Fogo verifica **a mola, as dobradiças, a fechadura e o alinhamento da folha** para identificar o que impede o fechamento completo. Em São Paulo e região, o atendimento começa com uma [visita técnica gratuita para avaliação](https://wa.me/5511991961322), com diagnóstico da causa e orçamento por item.
 
 ## Cinco causas, cinco consertos
 
@@ -39,7 +41,15 @@ Porta corta-fogo que não fecha sozinha é o defeito nº 1 em vistoria do Corpo 
 
 **3. Folha arrastando no piso.** Dobradiça gasta deixou a folha cair, ou o piso foi trocado e subiu. A porta chega perto e trava no chão. Ajuste de dobradiça ou correção da folga.
 
-**4. Trinco desalinhado.** A porta encosta mas não trava — o trinco bate na chapa-testa em vez de entrar. Realinhamento ou troca da fechadura. [Fechadura](/fechadura-porta-corta-fogo/).
+### 4. A porta chega ao batente, mas o trinco não encaixa
+
+A folha chega ao batente, mas fica sem travar? **Encostar não significa que o trinco entrou no encaixe.** Quando há desalinhamento, ele bate na chapa-testa em vez de entrar na abertura.
+
+A verificação profissional deve distinguir um problema de posição de uma falha no funcionamento da fechadura. Para avaliar o encaixe, é preciso observar onde o trinco toca a chapa-testa e se fica acima, abaixo ou ao lado da abertura. Na fechadura, deve-se verificar se o trinco recolhe ao acionar o mecanismo de abertura e retorna ao soltá-lo.
+
+Essas verificações orientam o diagnóstico antes da indicação de realinhamento ou troca da fechadura. Se precisar, mande pelo [WhatsApp](https://wa.me/5511991961322) um vídeo curto da porta abrindo e fechando, com fotos da fechadura.
+
+[Fechadura](/fechadura-porta-corta-fogo/).
 
 **5. Porta calçada ou travada de propósito.** Alguém colocou calço porque a mola pesava. O conserto é regular a força para abrir leve e fechar completo — e tirar o calço.
 
@@ -54,15 +64,16 @@ Mola nova em porta desalinhada deixa a abertura pesada e não resolve. Mola mais
 3. Visita técnica gratuita para confirmar e orçar — e, na maioria dos casos, resolver na hora.
 4. Aproveitamos para revisar as outras portas do prédio.
 
-## Precisa de conserto com urgência? Confirme a disponibilidade
+## Como consultar a disponibilidade para o condomínio
 
-Entre em contato com a Apoio pelo WhatsApp (11) 99196-1322 para consultar a disponibilidade de visita. Além do vídeo e das fotos indicados nesta página, informe a cidade, a torre ou escada, quantas portas estão afetadas e se o defeito impede a abertura ou o fechamento.
+Precisa de manutenção urgente nas portas corta-fogo do condomínio? Fale com nossa equipe pelo **WhatsApp (11) 99196-1322** para [consultar a disponibilidade de visita](https://wa.me/5511991961322). Para facilitar a avaliação do pedido, envie:
 
-A disponibilidade para comparecer ao condomínio e o prazo para concluir o reparo precisam ser confirmados no atendimento. A avaliação do defeito é necessária para definir se o serviço envolve regulagem, troca de componente ou outra intervenção.
+- **Localização:** cidade e identificação da torre ou escada.
+- **Quantidade:** quantas portas estão com problema.
+- **Defeito observado:** informe se a porta não abre, não fecha ou encosta sem travar.
+- **Imagens:** um vídeo curto da porta abrindo e fechando e fotos da mola, das dobradiças e da fechadura.
 
-### Vocês conseguem atender uma porta corta-fogo com defeito ainda hoje?
-
-Consulte a disponibilidade pelo WhatsApp (11) 99196-1322, informando a cidade e o problema encontrado. O atendimento no mesmo dia não deve ser considerado confirmado antes do retorno da equipe. O prazo de conclusão do conserto também depende da avaliação e dos componentes necessários.
+Ao enviar o pedido, solicite a confirmação da disponibilidade para a visita. Na avaliação, nossa equipe identifica a intervenção necessária e confirma o prazo para concluir o reparo.
 
 ## Perguntas frequentes
 

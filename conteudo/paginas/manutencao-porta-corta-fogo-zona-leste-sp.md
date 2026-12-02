@@ -33,7 +33,19 @@ A Zona Leste tem os maiores condomínios da cidade em número de torres — Itaq
 
 ## Condomínios de muitas torres: Itaquera, Penha, Vila Prudente, São Mateus, Sapopemba
 
-Seis, oito, doze torres com escada em cada uma. O erro comum é orçar tudo como se fosse uma porta só: cada escada tem histórico de uso e defeitos diferentes. Levantamos torre por torre, entregamos um relatório por prédio e propomos a execução em etapas, o que permite ao condomínio diluir o custo sem deixar nenhuma escada irregular.
+Em condomínios com várias torres, cada escada tem um histórico de uso e defeitos diferentes. Por isso, organizamos o trabalho em três momentos: **levantamento torre por torre, relatório por prédio e proposta de execução em etapas**.
+
+### Levantamento: avaliar cada torre antes de dividir o serviço
+
+Começamos pelo levantamento completo do condomínio, com visita técnica gratuita para avaliação. Avaliamos as portas torre por torre para identificar as necessidades de cada prédio, em vez de tratar todas as escadas como se tivessem os mesmos problemas.
+
+### Relatório: separar as necessidades de cada prédio
+
+Com o levantamento, entregamos um relatório por prédio. Essa separação permite ao síndico consultar as necessidades de cada torre e relacioná-las ao serviço proposto. **O levantamento é completo; a execução pode ser dividida.**
+
+### Proposta por etapas: organizar a execução no ritmo do caixa
+
+A partir do levantamento e dos relatórios, propomos a execução em etapas. O condomínio pode, por exemplo, executar uma torre de cada vez e distribuir o custo. Assim, o síndico considera as necessidades identificadas em todo o condomínio ao planejar a contratação por torre. Para agendar o levantamento, [fale com a Apoio pelo WhatsApp](https://wa.me/5511991961322).
 
 ## Prédios antigos: Mooca, Belém, Brás, Água Rasa
 
@@ -50,7 +62,7 @@ Tatuapé, Anália Franco, Mooca, Belém, Brás, Água Rasa, Carrão, Vila Formos
 ## Perguntas frequentes
 
 ### O condomínio tem 8 torres. Dá para fazer uma torre por mês?
-Dá. É a forma mais comum de contratação em condomínios grandes: levantamento completo de uma vez, execução por etapas no ritmo do caixa.
+Sim. Fazemos o levantamento completo de uma vez e entregamos um relatório por prédio. Com essa avaliação, propomos a execução por etapas, que pode ser organizada em uma torre por mês, no ritmo do caixa do condomínio.
 
 ### O síndico é responsável pelas portas?
 Sim. A manutenção das portas corta-fogo das áreas comuns é responsabilidade do condomínio, e o síndico responde por ela. [Responsabilidade do síndico](/blog/responsabilidade-sindico-manutencao-porta-corta-fogo/).

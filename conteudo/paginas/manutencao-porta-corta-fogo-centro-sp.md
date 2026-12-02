@@ -27,11 +27,20 @@ trust_strip: true
 bloqueio_antes_de_publicar: "nenhum"
 ---
 
-O Centro concentra o estoque de prédios mais antigo da cidade: edifícios residenciais e comerciais das décadas de 1940 a 1970 na República, Sé, Santa Cecília, Bela Vista, Consolação e Liberdade, muitos com escadas de emergência adaptadas depois da construção. As portas corta-fogo dessas escadas costumam ter 20, 30 anos de uso — e é isso que a Apoio atende por aqui: manutenção, restauração e substituição de portas que já cumpriram uma vida inteira.
+## Manutenção, restauração e troca de portas de escadas de emergência
+
+Atendemos portas corta-fogo de escadas de emergência em edifícios residenciais e comerciais antigos do Centro de São Paulo, inclusive em escadas adaptadas depois da construção. A manutenção abrange regulagem, restauração e substituição, conforme o estado da folha, do batente e das ferragens.
+
+Ferrugem, dobradiças travadas por camadas de tinta e ferragens fora de linha estão entre os problemas avaliados. Com a **visita técnica gratuita para avaliação**, nosso levantamento separa o que precisa só de regulagem, o que dá para restaurar e o que precisa mesmo ser substituído. Para agendar a visita, [fale com a Apoio pelo WhatsApp](https://wa.me/5511991961322).
+
+## O que verificamos quando há ferrugem
+
+Quando o condomínio identifica ferrugem, nosso levantamento considera **a integridade da folha e do batente** para orientar a escolha entre restauração e substituição. A avaliação não se limita à aparência da pintura: verificamos se há chapa perfurada, deformação estrutural ou adaptações que mudaram a construção original.
+
+Folha e batente íntegros permitem considerar a restauração. Já a presença desses comprometimentos orienta a indicação de substituição. Essa distinção é feita na visita técnica gratuita para avaliação, que pode ser agendada [pelo WhatsApp](https://wa.me/5511991961322).
 
 ## O que encontramos com mais frequência no Centro
 
-- **Ferrugem em folha e batente**, sobretudo em escadas com infiltração ou ventilação externa. Na maioria dos casos é tratável sem trocar a porta.
 - **Pintura sobre pintura**: décadas de repintura travando dobradiças e disfarçando amassados.
 - **Portas calçadas** por moradores ou funcionários porque a mola ficou pesada demais. O problema é a regulagem, não a porta.
 - **Ferragens fora de linha**: fechaduras e barras de fabricantes que não existem mais. Substituímos por componentes compatíveis sem alterar a folha.

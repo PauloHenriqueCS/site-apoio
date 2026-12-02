@@ -47,9 +47,17 @@ Classe de resistência ao fogo de 90 minutos do conjunto completo — folha, bat
 
 Folha simples nas larguras usuais de 80, 90 e 100 cm e altura de 210 cm; folha dupla conforme o vão. Medidas fora do padrão são tratadas por encomenda com o fabricante — a medição no local define.
 
-## P60, P90 ou P120?
+## Como conferir se a porta deve ser P60, P90 ou P120
 
-A classe é definida pelo projeto de segurança contra incêndio da edificação. P60 quase não é mais especificada em São Paulo; P90 é o padrão de escada; P120 aparece em compartimentações de maior risco. Se o projeto pede P120, veja a [porta P120](/porta-corta-fogo-p120/). [Diferença entre P90 e P120](/blog/porta-corta-fogo-p90-p120-diferenca/).
+### Localize a classe indicada no projeto
+
+A classe é definida pelo projeto de segurança contra incêndio da edificação. Para pedir a cotação, localize no projeto a indicação referente ao vão onde a porta será instalada e informe a classe exatamente como aparece no documento: P60, P90 ou P120. Ao enviar o trecho do projeto, mantenha visível a localização da porta, para relacionar a especificação ao vão.
+
+### Na reposição, confira o projeto e a identificação existente
+
+Antes de cotar a substituição, compare a classe indicada no projeto com a identificação do fabricante e da classe na folha da porta existente, quando estiver legível. Fotografe essa identificação e informe que o pedido é para reposição, junto com a localização da porta na edificação.
+
+Se o projeto não estiver disponível, a identificação estiver ilegível ou as informações não baterem, [fale com a Apoio pelo WhatsApp](https://wa.me/5511991961322) antes de fechar o pedido. A Apoio faz visita técnica gratuita para avaliação.
 
 ## Preço
 

@@ -31,7 +31,11 @@ trust_strip: true
 bloqueio_antes_de_publicar: "nenhum"
 ---
 
-A Zona Sul é onde mais se constrói torre residencial em São Paulo — e onde se concentram os condomínios com dezenas de portas corta-fogo por escada, além do eixo corporativo da Berrini e Chácara Santo Antônio, dos hospitais e dos hotéis do entorno de Congonhas. A Apoio atende toda a região com manutenção preventiva e corretiva, restauração e substituição de portas corta-fogo, com levantamento por lote e execução programada.
+## Atendimento a condomínios, edifícios comerciais, hospitais e hotéis
+
+Atendemos administradores de **condomínios, edifícios comerciais, hospitais e hotéis** com manutenção preventiva e corretiva de portas corta-fogo na Zona Sul, além de restauração e substituição. O atendimento abrange as torres residenciais da região, o eixo corporativo da Berrini e Chácara Santo Antônio, os hospitais e os hotéis do entorno de Congonhas.
+
+Para edifícios com várias portas, realizamos **levantamento por lote e execução programada**. A visita técnica para avaliação é gratuita: [fale com a Apoio pelo WhatsApp](https://wa.me/5511991961322).
 
 ## Bairros com página própria
 
@@ -43,11 +47,13 @@ Alguns bairros têm perfil e demanda específicos e ganharam página dedicada: [
 
 **Ipiranga e Sacomã** — mistura de prédios antigos e torres novas; nos antigos, ferrugem e ferragem fora de linha; nos novos, ajuste pós-obra.
 
-**Brooklin e Campo Belo** — edifícios comerciais e residenciais de alto padrão, com administração exigente em registro e documentação. Entregamos relatório por porta.
-
 **Jabaquara, Vila Mascote e Cidade Ademar** — condomínios grandes, com várias torres, onde a execução por etapas faz diferença no orçamento.
 
 **Interlagos, Socorro e Santo Amaro industrial** — galpões e indústrias com portas de compartimentação e barras antipânico em saídas de fábrica.
+
+### Manutenção em edifícios no Brooklin e em Campo Belo
+
+- Brooklin e Campo Belo: manutenção de portas corta-fogo em edifícios comerciais e residenciais, com relatório por porta para o registro e a documentação exigidos pela administração. Em condomínios com várias torres, o relatório é separado por prédio.
 
 ## Por que síndicos da Zona Sul chamam a Apoio
 

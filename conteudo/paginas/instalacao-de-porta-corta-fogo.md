@@ -28,7 +28,13 @@ trust_strip: true
 bloqueio_antes_de_publicar: "nenhum"
 ---
 
-Instalar uma porta corta-fogo é instalar um conjunto: batente no prumo, folha alinhada, três dobradiças, mola regulada, fechadura e trinco encaixando, barra antipânico acionando no sentido da fuga. A Apoio fornece e instala portas P90 e P120, simples e duplas, em condomínios, empresas, hotéis, hospitais e indústrias de São Paulo e região — obra nova ou substituição de porta existente.
+A Apoio fornece e instala portas P90 e P120, simples e duplas, em condomínios, empresas, hotéis, hospitais e indústrias de São Paulo e região — obra nova ou substituição de porta existente.
+
+## Conjunto instalado conforme o projeto
+
+A porta corta-fogo é instalada como conjunto: folha, batente metálico, dobradiças e fechadura com trinco. A classificação vale para esse conjunto instalado corretamente, e não para a folha sozinha.
+
+Barra antipânico, mola aérea, selecionador de folhas (em porta dupla) e visor são acessórios: entram quando o projeto de segurança contra incêndio ou a exigência do imóvel pedem. Na instalação, a Apoio faz a fixação e o alinhamento do batente e da folha, monta as ferragens e os acessórios previstos e termina com a regulagem e o teste do conjunto.
 
 ## Etapas da instalação
 

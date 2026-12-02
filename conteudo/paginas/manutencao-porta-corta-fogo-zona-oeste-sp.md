@@ -33,7 +33,7 @@ A Zona Oeste mistura três realidades para quem cuida de porta corta-fogo: os pr
 
 ## Prédios reconvertidos: Lapa, Vila Leopoldina, Água Branca
 
-Empreendimentos novos em terrenos que eram industriais costumam entregar portas corta-fogo bem instaladas, mas sem regulagem depois da obra. Um ano de uso e a mola está frouxa, a folha arrasta no piso nivelado depois e a barra da saída de emergência do salão de festas nunca foi testada. Fazemos a primeira manutenção pós-entrega e deixamos a rotina organizada para o síndico.
+Nos condomínios e escritórios entregues em antigos terrenos industriais da Lapa, Vila Leopoldina e Água Branca, fazemos a **primeira manutenção pós-entrega** com atenção à regulagem da mola, ao movimento da folha em relação ao piso acabado e ao funcionamento da barra antipânico nas portas que possuem esse componente. A revisão considera o uso da porta depois da conclusão dos pisos e revestimentos. Com a visita técnica gratuita para avaliação, identificamos os ajustes necessários e orientamos o síndico sobre a organização da rotina de manutenção. Para agendar, [fale com a Apoio pelo WhatsApp](https://wa.me/5511991961322).
 
 ## Residenciais consolidados: Perdizes, Pompeia, Alto de Pinheiros, Sumaré
 

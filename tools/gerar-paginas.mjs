@@ -10,7 +10,7 @@
  * corpo é só um comentário HTML (ex.: NAP pendente) não são renderizadas, e
  * páginas com bloqueio != "nenhum" saem com noindex e ficam fora do sitemap.
  */
-import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { globSync } from 'node:fs';
@@ -508,7 +508,21 @@ function ctaEscuro() {
 }
 
 // Seção "Escolha com segurança" (orientação técnica) — usada na /produtos/ e em cada produto
-function orientacaoTecnica() {
+/** Seções vindas da FirstOnAI para páginas montadas por código (conteudo/secoes/<slug>.md). */
+function secoesExtras(slug) {
+  const arq = resolve(ROOT, 'conteudo/secoes', slug + '.md');
+  if (!existsSync(arq)) return '';
+  const p = parseCorpo(readFileSync(arq, 'utf8'), { semLead: true });
+  return `  <section class="post-body rail">
+    <article class="post">
+${p.corpoHtml}
+    </article>
+  </section>
+
+`;
+}
+
+function orientacaoTecnica({ semLead = false } = {}) {
   return `  <section class="prod-orient rail" aria-labelledby="orient-title">
     <div class="prod-orient__img">
       <picture><source srcset="/assets/img/produtos/orientacao-tecnica.webp" type="image/webp"><img src="/assets/img/produtos/orientacao-tecnica.png" alt="Técnico da Apoio avaliando uma porta corta-fogo" width="1536" height="1024" loading="lazy" decoding="async"></picture>
@@ -516,7 +530,7 @@ function orientacaoTecnica() {
     <div class="prod-orient__text">
       <p class="eyebrow">Escolha com segurança</p>
       <h2 id="orient-title">Não sabe qual componente é o correto?</h2>
-      <p class="prod-orient__lead">Nossa equipe técnica ajuda você a identificar o produto ideal para o seu tipo de porta, garantindo compatibilidade, segurança e conformidade com as normas.</p>
+      ${semLead ? '' : `<p class="prod-orient__lead">Nossa equipe técnica ajuda você a identificar o produto ideal para o seu tipo de porta, garantindo compatibilidade, segurança e conformidade com as normas.</p>`}
       <ul class="prod-orient__list">
         <li>${ICON_ORIENT.gear} Orientação técnica especializada</li>
         <li>${ICON_ORIENT.doc} Produtos em conformidade com as normas</li>
@@ -743,7 +757,7 @@ ${header()}
     <div class="container">
       <p class="eyebrow">Nosso catálogo</p>
       <h2 id="cat-title" class="h-section">Tudo o que sua porta corta-fogo precisa.</h2>
-      <p class="lead">Nossos produtos são vendidos com orientação técnica para garantir a escolha correta e a total compatibilidade com o seu sistema.</p>
+
       <div class="prod-filtros" id="prodFiltros" role="group" aria-label="Filtrar produtos">
         ${filtros}
       </div>
@@ -753,7 +767,7 @@ ${cards}
     </div>
   </section>
 
-${orientacaoTecnica()}
+${secoesExtras('produtos')}${orientacaoTecnica({ semLead: true })}
 
 ${ctaEscuro()}
 </main>
@@ -854,7 +868,7 @@ ${cards}
     </div>
   </section>
 
-${orientacaoServicos()}
+${secoesExtras('servicos')}${orientacaoServicos()}
 
 ${ctaEscuro()}
 </main>
