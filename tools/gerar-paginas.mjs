@@ -14,6 +14,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { globSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://apoiocortafogo.com';
@@ -238,15 +239,27 @@ function expandirTitulos(bs) {
 
 function ehComentario(b) { return b.join('\n').trim().startsWith('<!--'); }
 function renderBloco(b) {
+  // resumo em destaque: bloco todo em "> " (ex.: "> **Resumo rápido**" + lista)
+  if (b.every(l => /^>/.test(l))) {
+    const inner = blocos(b.map(l => l.replace(/^>\s?/, '')).join('\n')).map(renderBloco).join('');
+    return `<aside class="post-resumo">${inner}</aside>`;
+  }
+  // tabela Markdown (cabeçalho, linha separadora, linhas)
+  if (b.length >= 2 && b.every(l => /^\|.*\|\s*$/.test(l)) && /^\|[\s:|-]+\|\s*$/.test(b[1])) {
+    const cel = (l) => l.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()));
+    const [cab, , ...linhas] = b;
+    return `<div class="post-tabela"><table><thead><tr>${cel(cab).map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead>`
+      + `<tbody>${linhas.map(l => `<tr>${cel(l).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
   if (b.every(l => /^\d+\.\s/.test(l))) return `<ol>${b.map(l => `<li>${inline(l.replace(/^\d+\.\s/, ''))}</li>`).join('')}</ol>`;
   if (b.every(l => /^-\s/.test(l))) return `<ul>${b.map(l => `<li>${inline(l.replace(/^-\s/, ''))}</li>`).join('')}</ul>`;
   return `<p>${inline(b.join(' '))}</p>`;
 }
 
 /** Retorna { lead, corpoHtml, faq:[{q,aHtml,aText}], palavras } */
-function parseCorpo(body) {
+function parseCorpo(body, { semLead = false } = {}) {
   const bs = expandirTitulos(blocos(body));
-  let lead = '';
+  let lead = semLead ? null : '';   // semLead: o 1º parágrafo fica no corpo, na ordem do texto
   const introExtra = [];
   const secoes = [];       // { h2, itens:[html] }
   const faq = [];
@@ -264,13 +277,20 @@ function parseCorpo(body) {
       contagem.push(titulo);
       continue;
     }
-    if (/^###\s+/.test(head0)) { pendingQ = head0.replace(/^###\s+/, '').trim(); continue; }
+    if (/^###\s+/.test(head0)) {
+      const t3 = head0.replace(/^###\s+/, '').trim();
+      if (emFaq) { pendingQ = t3; continue; }
+      // subtítulo dentro de uma seção comum (antes era descartado)
+      contagem.push(t3);
+      if (cur) cur.itens.push(`<h3>${inline(t3)}</h3>`); else introExtra.push(`<h3>${inline(t3)}</h3>`);
+      continue;
+    }
     if (ehComentario(b)) continue;                     // seção com dado pendente: não renderiza
     contagem.push(b.join(' '));
     if (emFaq && pendingQ) { faq.push({ q: pendingQ, aHtml: inline(b.join(' ')), aText: b.join(' ') }); pendingQ = null; continue; }
     const html = renderBloco(b);
     if (cur) cur.itens.push(html);
-    else if (!lead) lead = inline(b.join(' '));         // primeiro parágrafo = lead do hero
+    else if (lead === '') lead = inline(b.join(' '));         // primeiro parágrafo = lead do hero
     else introExtra.push(html);
   }
 
@@ -283,7 +303,7 @@ function parseCorpo(body) {
 
   const palavras = contagem.join(' ').split(/\s+/).filter(Boolean).length
     + faq.reduce((n, f) => n + (f.q + ' ' + f.aText).split(/\s+/).length, 0);
-  return { lead, corpoHtml, faq, palavras };
+  return { lead: lead || '', corpoHtml, faq, palavras };
 }
 
 /* ---------- Schema ---------- */
@@ -387,7 +407,7 @@ function paginaBlog(fm, slug, parsed) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'BlogPosting', '@id': url + '#post', mainEntityOfPage: url, headline: fm.title, description: fm.description,
-        inLanguage: 'pt-BR', datePublished: HOJE, dateModified: HOJE,
+        inLanguage: 'pt-BR', datePublished: fm.data || HOJE, dateModified: fm.data || HOJE,
         author: { '@type': 'Organization', name: MARCA, url: SITE + '/' },
         publisher: { '@type': 'Organization', name: MARCA, url: SITE + '/', logo: { '@type': 'ImageObject', url: `${SITE}/assets/img/logo-apoio.png` } },
         image: OG_BLOG },
@@ -398,18 +418,18 @@ function paginaBlog(fm, slug, parsed) {
   const corpo = [parsed.corpoHtml, faqVisivel(parsed.faq)].filter(Boolean).join('\n');
   return head({
     titulo: fm.title, descricao: fm.description, url, tipo: 'article', ogImage: OG_BLOG, robots, jsonld,
-    extra: `<meta property="article:published_time" content="${HOJE}">\n`,
+    extra: `<meta property="article:published_time" content="${fm.data || HOJE}">\n`,
   }) + `
 ${header()}
 
 <main id="main" class="page-top">
   <section class="post-hero rail" aria-labelledby="post-title">
     <div class="post-hero__inner">
-      <p class="eyebrow">Guia técnico</p>
+      <p class="eyebrow">${esc(fm.categoria || 'Guia técnico')}</p>
       <h1 id="post-title">${esc(fm.h1)}</h1>
       <p class="post-hero__dek">${esc(fm.description)}</p>
       <p class="post-hero__meta">
-        <span><time datetime="${HOJE}">${dataLonga(HOJE)}</time></span>
+        <span><time datetime="${fm.data || HOJE}">${dataLonga(fm.data || HOJE)}</time></span>
         <span>${minutos} min de leitura</span>
       </p>
     </div>
@@ -900,7 +920,7 @@ for (const arq of arquivos) {
   const { fm, body } = parseFrontmatter(readFileSync(join(dir, arq), 'utf8'));
   if (!fm.url || !fm.layout) { console.log(`  ! ignorado (sem url/layout): ${arq}`); continue; }
   const slug = fm.url.replace(/^\/|\/$/g, '');           // ex.: "instalacao-de-porta-corta-fogo" ou "blog/comprar-..."
-  const parsed = parseCorpo(body);
+  const parsed = parseCorpo(body, { semLead: fm.lead_no_corpo === 'true' });
   const html = fm.layout === 'blog' ? paginaBlog(fm, slug, parsed)
     : slug === 'produtos' ? paginaProdutosHub(fm)
     : slug === 'servicos' ? paginaServicosHub(fm)
@@ -913,7 +933,7 @@ for (const arq of arquivos) {
   writeFileSync(join(outDir, 'index.html'), html);
   if (fm.layout === 'blog') {
     nBlog++;
-    blogNovos.push({ slug: slug.replace(/^blog\//, ''), titulo: fm.h1, descricao: fm.description, data: HOJE, categoria: 'Guia técnico', minutos: Math.max(2, Math.round(parsed.palavras / 180)) });
+    blogNovos.push({ slug: slug.replace(/^blog\//, ''), titulo: fm.h1, descricao: fm.description, data: fm.data || HOJE, categoria: fm.categoria || 'Guia técnico', minutos: Math.max(2, Math.round(parsed.palavras / 180)) });
   } else nConteudo++;
 }
 console.log(`  ✓ ${nConteudo} páginas de conteúdo + ${nBlog} artigos de blog`);
@@ -983,6 +1003,9 @@ const paginas = ['index.html', ...globSync('*/index.html', { cwd: ROOT }), ...gl
   .map(p => p.split('\\').join('/'));
 const vistos = new Set();
 const urls = [];
+const HOJE_REAL = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+const LASTMOD_ANTIGO = {};
+for (const m of readFileSync(resolve(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) LASTMOD_ANTIGO[m[1]] = m[2];
 for (const p of paginas) {
   if (vistos.has(p)) continue; vistos.add(p);
   const h = readFileSync(join(ROOT, p), 'utf8');
@@ -992,14 +1015,20 @@ for (const p of paginas) {
   const loc = SITE + '/' + rel;
   const prio = rel === '' ? '1.0' : /^blog\//.test(rel) ? '0.7' : rel === 'servicos/' || rel === 'produtos/' ? '0.9' : '0.8';
   const freq = rel === '' || /^blog\//.test(rel) ? 'monthly' : 'monthly';
-  urls.push({ loc, prio, freq });
+  // lastmod: página igual à versão commitada mantém a data que já estava no sitemap;
+  // página nova ou alterada recebe a data real de hoje.
+  let commitada = null;
+  try { commitada = execSync(`git show HEAD:${p}`, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch {}
+  const semCR = (t) => t.replace(/\r/g, '');
+  const lastmod = commitada !== null && semCR(commitada) === semCR(h) && LASTMOD_ANTIGO[loc] ? LASTMOD_ANTIGO[loc] : HOJE_REAL;
+  urls.push({ loc, prio, freq, lastmod });
 }
 urls.sort((a, b) => (b.prio.localeCompare(a.prio)) || a.loc.localeCompare(b.loc));
 writeFileSync(resolve(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${HOJE}</lastmod>
+    <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.freq}</changefreq>
     <priority>${u.prio}</priority>
   </url>`).join('\n')}
