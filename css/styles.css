@@ -243,6 +243,7 @@ h1,h2,h3{color:var(--ink);line-height:1.08;letter-spacing:-.02em;font-weight:500
 .services__index-item.is-active .services__index-num{font-size:2.2rem;color:var(--brand);font-weight:500}
 .services__index-item.is-active .services__index-name{font-size:1.75rem;font-weight:500}
 .services__index-desc{display:none}
+.services__index-link{display:none}
 
 .services__copy{display:flex;flex-direction:column;justify-content:center;padding-block:3rem;max-width:420px}
 .services__copy h2{margin-bottom:1.25rem}
@@ -256,6 +257,8 @@ h1,h2,h3{color:var(--ink);line-height:1.08;letter-spacing:-.02em;font-weight:500
 .services__panel.is-active{opacity:1;visibility:visible;position:relative}
 .services__panel-title{font-size:1.2rem;font-weight:500;margin-bottom:.6rem}
 .services__panel p{color:var(--muted);font-size:1.05rem;max-width:36ch}
+.services__panel p a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:2px;text-underline-offset:3px}
+.services__panel p a:hover{text-decoration-color:var(--ink)}
 .services__index-title{display:none}
 
 /* linha + seta: avança para o próximo serviço */
@@ -296,6 +299,8 @@ h1,h2,h3{color:var(--ink);line-height:1.08;letter-spacing:-.02em;font-weight:500
   .services__index-item.is-active .services__index-num{font-size:1.35rem}
   .services__index-item.is-active .services__index-name{display:none}
   .services__all{display:inline-flex;align-self:flex-start;margin:2rem 0 0 1.5rem}
+  .services__index-link{display:block;margin:.5rem 0 0 3.75rem;color:var(--muted);font-size:1rem;line-height:1.55}
+  .services__index-link a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brand);text-decoration-thickness:2px;text-underline-offset:3px}
 }
 
 /* =========================================================

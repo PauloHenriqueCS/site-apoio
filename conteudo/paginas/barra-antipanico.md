@@ -5,7 +5,7 @@ canonical: "https://apoiocortafogo.com/barra-antipanico/"
 prioridade: P0
 status: "Criar"
 layout: servico
-title: "Barra Antipânico: Instalação e Manutenção em São Paulo | Apoio"
+title: "Barra Antipânico: Instalação e Troca em São Paulo | Apoio"
 description: "Instalação, regulagem, manutenção e troca de barras antipânico em portas corta-fogo em São Paulo. Barras simples e duplas conforme NBR 11785. Visita gratuita."
 h1: "Barra Antipânico: Instalação e Manutenção em São Paulo"
 keyword_principal: "barra antipânico instalação"

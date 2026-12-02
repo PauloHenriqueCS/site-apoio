@@ -5,7 +5,7 @@ canonical: "https://apoiocortafogo.com/servicos/"
 prioridade: P0
 status: "Recriar URL histórica"
 layout: hub
-title: "Serviços em Portas Corta-Fogo em São Paulo | Apoio Corta Fogo"
+title: "Serviços em Portas Corta-Fogo em São Paulo"
 description: "Instalação, manutenção, restauração, barras antipânico e vistoria de portas corta-fogo em São Paulo. Conheça os serviços da Apoio e solicite avaliação."
 h1: "Serviços em Portas Corta-Fogo"
 keyword_principal: "serviços porta corta fogo"
