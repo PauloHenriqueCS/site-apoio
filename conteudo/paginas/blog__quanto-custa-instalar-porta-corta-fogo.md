@@ -7,7 +7,7 @@ description: "Compare orçamentos de porta corta-fogo em São Paulo: medidas, ba
 h1: "Quanto custa instalar uma porta corta-fogo? Como comparar orçamentos em São Paulo"
 keyword_principal: "quanto custa instalar porta corta-fogo"
 categoria: "Instalação de portas corta-fogo"
-data: "2026-12-02"
+data: "2026-11-26"
 schema: "BlogPosting + BreadcrumbList + FAQPage"
 lead_no_corpo: true
 trust_strip: false

@@ -7,7 +7,7 @@ description: "Compare propostas de manutenção de portas corta-fogo com quatro 
 h1: "Como escolher uma empresa para manutenção de portas corta-fogo: quatro perguntas para comparar propostas"
 keyword_principal: "como escolher empresa de manutenção de portas corta-fogo"
 categoria: "Manutenção de portas corta-fogo"
-data: "2026-12-02"
+data: "2026-11-03"
 schema: "BlogPosting + BreadcrumbList + FAQPage"
 lead_no_corpo: true
 trust_strip: false

@@ -5,6 +5,7 @@ canonical: "https://apoiocortafogo.com/blog/porta-anti-chama-diferenca/"
 prioridade: P2
 status: "Criar"
 layout: blog
+data: "2026-11-15"
 title: "Porta Anti-Chama x Porta Corta-Fogo: Existe Diferença? | Apoio"
 description: "Porta anti-chama, porta contra fogo, porta corta-incêndio: o que esses nomes significam e como identificar a porta corta-fogo certificada de verdade."
 h1: "Porta anti-chama x porta corta-fogo: existe diferença?"

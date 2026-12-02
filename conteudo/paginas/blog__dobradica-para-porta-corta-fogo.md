@@ -7,7 +7,7 @@ description: "Compare dobradiça com mola e fixa reforçada, entenda o sentido d
 h1: "Dobradiça para porta corta-fogo: com mola ou fixa reforçada?"
 keyword_principal: "dobradiça para porta corta-fogo"
 categoria: "Componentes para portas corta-fogo"
-data: "2026-12-02"
+data: "2026-11-09"
 schema: "BlogPosting + BreadcrumbList + FAQPage"
 lead_no_corpo: true
 trust_strip: false

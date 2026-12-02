@@ -5,6 +5,7 @@ canonical: "https://apoiocortafogo.com/blog/vistoria-bombeiros-porta-corta-fogo/
 prioridade: P2
 status: "Criar"
 layout: blog
+data: "2026-11-23"
 title: "O que o Bombeiro Verifica na Porta Corta-Fogo no AVCB | Apoio"
 description: "Checklist do que o Corpo de Bombeiros de São Paulo verifica nas portas corta-fogo na vistoria do AVCB, item por item, e o que fazer antes para não reprovar."
 h1: "O que o Corpo de Bombeiros verifica na porta corta-fogo na vistoria do AVCB"

@@ -7,7 +7,7 @@ description: "Entenda o preparo de fábrica da folha e quais fotos enviar para s
 h1: "Troca de fechadura de embutir para porta corta-fogo: como solicitar"
 keyword_principal: "troca de fechadura de embutir para porta corta-fogo"
 categoria: "Portas corta-fogo · Componentes"
-data: "2026-12-02"
+data: "2026-11-16"
 schema: "BlogPosting + BreadcrumbList + FAQPage"
 lead_no_corpo: true
 trust_strip: false

@@ -1034,7 +1034,9 @@ for (const p of paginas) {
   let commitada = null;
   try { commitada = execSync(`git show HEAD:${p}`, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch {}
   const semCR = (t) => t.replace(/\r/g, '');
-  const lastmod = commitada !== null && semCR(commitada) === semCR(h) && LASTMOD_ANTIGO[loc] ? LASTMOD_ANTIGO[loc] : HOJE_REAL;
+  // artigo do blog: lastmod = data do próprio artigo (modified_time ou published_time)
+  const dataPost = (h.match(/<meta property="article:modified_time" content="([^"]+)"/) || h.match(/<meta property="article:published_time" content="([^"]+)"/) || [])[1];
+  const lastmod = dataPost ? dataPost : commitada !== null && semCR(commitada) === semCR(h) && LASTMOD_ANTIGO[loc] ? LASTMOD_ANTIGO[loc] : HOJE_REAL;
   urls.push({ loc, prio, freq, lastmod });
 }
 urls.sort((a, b) => (b.prio.localeCompare(a.prio)) || a.loc.localeCompare(b.loc));

@@ -5,6 +5,7 @@ canonical: "https://apoiocortafogo.com/blog/restaurar-ou-trocar-custo/"
 prioridade: P2
 status: "Criar"
 layout: blog
+data: "2026-11-05"
 title: "Restaurar ou Trocar a Porta Corta-Fogo: Custo Comparado | Apoio"
 description: "Restaurar ou trocar a porta corta-fogo? Veja o que pesa no custo de cada opção, quando a restauração sai mais barata e quando a troca é inevitável."
 h1: "Restaurar ou trocar a porta corta-fogo: custo comparado"

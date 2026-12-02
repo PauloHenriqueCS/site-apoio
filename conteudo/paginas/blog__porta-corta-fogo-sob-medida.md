@@ -5,6 +5,7 @@ canonical: "https://apoiocortafogo.com/blog/porta-corta-fogo-sob-medida/"
 prioridade: P2
 status: "Criar"
 layout: blog
+data: "2026-11-13"
 title: "Porta Corta-Fogo Sob Medida: Quando Precisa e Como Pedir | Apoio"
 description: "Vão fora do padrão? Entenda quando a porta corta-fogo sob medida é necessária, o que medir e os limites da certificação. Guia da Apoio Corta Fogo."
 h1: "Porta corta-fogo sob medida: quando é necessária e como especificar"

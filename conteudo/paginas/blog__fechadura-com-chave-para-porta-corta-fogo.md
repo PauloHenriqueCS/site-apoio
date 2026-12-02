@@ -7,7 +7,7 @@ description: "Entenda o controle de acesso externo e a abertura sem chave pelo l
 h1: "Fechadura com chave para porta corta-fogo: acesso externo e saída"
 keyword_principal: "fechadura com chave para porta corta-fogo"
 categoria: "Portas corta-fogo · Componentes"
-data: "2026-12-02"
+data: "2026-11-14"
 schema: "BlogPosting + BreadcrumbList + FAQPage"
 lead_no_corpo: true
 trust_strip: false

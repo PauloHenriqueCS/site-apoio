@@ -7,7 +7,7 @@ description: "Entenda a montagem da fechadura de sobrepor para porta corta-fogo,
 h1: "Fechadura de sobrepor para porta corta-fogo: montagem e reposição"
 keyword_principal: "fechadura de sobrepor para porta corta-fogo"
 categoria: "Portas corta-fogo · Componentes"
-data: "2026-12-02"
+data: "2026-11-01"
 schema: "BlogPosting + BreadcrumbList + FAQPage"
 lead_no_corpo: true
 trust_strip: false

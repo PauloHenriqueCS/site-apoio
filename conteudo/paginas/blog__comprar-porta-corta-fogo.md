@@ -5,6 +5,7 @@ canonical: "https://apoiocortafogo.com/blog/comprar-porta-corta-fogo/"
 prioridade: P2
 status: "Criar"
 layout: blog
+data: "2026-11-20"
 title: "Comprar Porta Corta-Fogo: O que Avaliar no Orçamento | Apoio"
 description: "Vai comprar porta corta-fogo? Veja o que conferir antes de pedir orçamento: classe, medidas, ferragens, certificação e instalação. Guia da Apoio Corta Fogo."
 h1: "Comprar porta corta-fogo: o que avaliar antes de pedir orçamento"
